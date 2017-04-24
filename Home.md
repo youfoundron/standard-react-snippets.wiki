@@ -1,1 +1,1 @@
-Welcome to the standard-react-snippets wiki!
+Docs are currently out of date right. Take a look at `snippets/React (JSX).cson` and you'll get what's going on in here.
