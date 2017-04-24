@@ -1,5 +1,5 @@
-## DISCLAIMER
-Docs are not complete!
+## !!!DISCLAIMER!!!
+Docs are not complete!  
 Take a look at snippets/React (JSX).cson and you'll get what's going on.
 
 ### React: empty import - `_i`
