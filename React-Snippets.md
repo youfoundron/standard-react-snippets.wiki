@@ -1,3 +1,7 @@
+## DISCLAIMER
+Docs are not complete!
+Take a look at snippets/React (JSX).cson and you'll get what's going on.
+
 ### React: empty import - `_i`
 ```
 import ${1} from '${2}'
