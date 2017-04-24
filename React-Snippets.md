@@ -114,26 +114,48 @@ isMounted()
 
 ### React: Class.propTypes = { ... } - `_cpt`
 ```
-.PropTypes = {
-  : React.PropTypes.string
-}},
+.propTypes = {
+  : PropTypes.string
+},
+```
+
+### React: Class.defaultProps = { ... } - `_cdp`
+```
+.defaultProps = {
+  : 
+},
+```
+
+### React: static contextTypes = { ... } - `_scct`
+```
+static contextTypes = {
+  : PropTypes.string
+}
+```
+
+### React: static propTypes = { ... } - `_scpt`
+```
+static propTypes = {
+  : PropTypes.string
+}
+```
+
+### React: static defaultProps = { ... } - `_scdp`
+```
+static defaultProps = {
+  :
+}
 ```
 
 ### React: propTypes { ... } - `_pt`
 ```
 propTypes: {
-  : React.PropTypes.string
+  : PropTypes.string
 },
-```
-
-### React: React.PropTypes. - `_rpt`
-```
-React.PropTypes.
 ```
 
 ### React: class skeleton - `_cer`
 ```
-'use strict'
 import React from 'react'
 
 class  extends React.Component {
@@ -151,10 +173,10 @@ export default
 
 ### React: createClass skeleton - `_rcc`
 ```
-'use strict'
 import React from 'react'
+import createReactClass from 'create-react-class'
 
-export default React.createClass({
+export default createReactClass({
 
   render() {
     return (
