@@ -1,1 +1,2 @@
-Docs are currently out of date right. Take a look at `snippets/React (JSX).cson` and you'll get what's going on in here.
+Docs are currently out of date :/  
+Take a look at [`snippets/React (JSX).cson`](https://github.com/rongierlach/standard-react-snippets/blob/master/snippets/React%20(JSX).cson) and you'll get what's going on
