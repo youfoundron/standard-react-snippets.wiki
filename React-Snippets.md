@@ -8,6 +8,28 @@ import ${1} from '${2}'
 import React from 'react'
 ```
 
+### React: import PropTypes - `_ipt`
+```
+import PropTypes from 'prop-types'
+```
+
+### React: import createReactClass - `_icc`
+```
+import createReactClass from 'create-react-class'
+```
+
+### React: import React & PropTypes - `_irp`
+```
+import React from 'react'
+import PropTypes from 'prop-types'
+```
+
+### React: import React & createReactClass - `_ircc`
+```
+import React from 'react'
+import createReactClass from 'create-react-class'
+```
+
 ### React: import ReactDOM - `_ird`
 ```
 import ReactDOM from 'react-dom'
