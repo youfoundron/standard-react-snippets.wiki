@@ -1,6 +1,6 @@
 ## !!!DISCLAIMER!!!
 Docs are not complete!  
-Take a look at snippets/React (JSX).cson and you'll get what's going on.
+Take a look at [`snippets/React (JSX).cson`](https://github.com/rongierlach/standard-react-snippets/blob/master/snippets/React%20(JSX).cson) and you'll get what's going on.
 
 ### React: empty import - `_i`
 ```
